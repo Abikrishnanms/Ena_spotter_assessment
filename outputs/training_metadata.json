@@ -1,0 +1,55 @@
+{
+  "selected_model": "Hybrid Huber + XGB (Log-RPM L1)",
+  "train_rows_chronological": 38477,
+  "test_rows_chronological": 9523,
+  "full_refit_rows": 48000,
+  "split_date": "2025-09-01",
+  "holdout_metrics": {
+    "Model": "Hybrid Huber + XGB (Log-RPM L1)",
+    "MAE": 91.0203442193507,
+    "RMSE": 630.0535752119356,
+    "R2": 0.8295425119906882
+  },
+  "category_breakdown": [
+    {
+      "Rate_Category": "Below 5K",
+      "Count": 9015,
+      "MAE": 51.24217231990094,
+      "RMSE": 213.55298931448266,
+      "Average_Actual": 2187.3127132556847,
+      "Average_Predicted": 2181.050107556428
+    },
+    {
+      "Rate_Category": "5K-10K",
+      "Count": 484,
+      "MAE": 327.94879861060184,
+      "RMSE": 1188.9394297123622,
+      "Average_Actual": 5637.596074380165,
+      "Average_Predicted": 5350.255239328273
+    },
+    {
+      "Rate_Category": "10K-15K",
+      "Count": 18,
+      "MAE": 9060.388736451416,
+      "RMSE": 9162.245967716235,
+      "Average_Actual": 12559.275555555556,
+      "Average_Predicted": 3498.8868191041383
+    },
+    {
+      "Rate_Category": "15K-20K",
+      "Count": 4,
+      "MAE": 12695.38497813872,
+      "RMSE": 12788.115176869305,
+      "Average_Actual": 17380.2825,
+      "Average_Predicted": 4684.8975218612795
+    },
+    {
+      "Rate_Category": "Above 20K",
+      "Count": 2,
+      "MAE": 16121.39942037913,
+      "RMSE": 16121.992065701786,
+      "Average_Actual": 20247.129999999997,
+      "Average_Predicted": 4125.730579620869
+    }
+  ]
+}

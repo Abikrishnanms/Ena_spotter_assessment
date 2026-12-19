@@ -1,0 +1,24 @@
+# Virtual environments
+.venv/
+.venv312/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Large legacy intermediate notebook CSVs
+data/processed/
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
